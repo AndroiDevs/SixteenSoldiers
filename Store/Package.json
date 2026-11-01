@@ -1,5 +1,11 @@
 [
   {
+    "id": "coins_5",
+    "coins": 5,
+    "price": 0.51,
+    "title": "Light Pack"
+  },
+  {
     "id": "coins_10",
     "coins": 10,
     "price": 1.01,
